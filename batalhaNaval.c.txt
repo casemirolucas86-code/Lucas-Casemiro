@@ -1,0 +1,38 @@
+#include <stdio.h>
+
+// Definição dos tamanhos dos navios
+#define TAMANHO_N1 3
+#define TAMANHO_N2 2
+
+int main() {
+    // --- 1. ENTRADA DE DADOS: Definição dos Navios (Utilização de Vetores) ---
+
+    // Navio 1: Vertical (X constante, Y variável)
+    // O posicionamento é simulado através da inicialização dos vetores.
+    int navio1_x[TAMANHO_N1] = {5, 5, 5};   // Colunas (X)
+    int navio1_y[TAMANHO_N1] = {1, 2, 3};   // Linhas (Y)
+
+    // Navio 2: Horizontal (Y constante, X variável)
+    int navio2_x[TAMANHO_N2] = {8, 9};      // Colunas (X)
+    int navio2_y[TAMANHO_N2] = {6, 6};      // Linhas (Y)
+
+    // --- 2. SAÍDA DE DADOS: Exibição Organizada das Coordenadas ---
+
+    // Exibindo o Navio 1 (Vertical)
+    printf("--- Posicionamento do Navio 1 (Vertical - %d segmentos) ---\n", TAMANHO_N1);
+    for (int i = 0; i < TAMANHO_N1; i++) {
+        // Exibe a coordenada de cada segmento
+        printf("Segmento %d: Coordenada (X: %d, Y: %d)\n", i + 1, navio1_x[i], navio1_y[i]);
+    }
+
+    printf("\n"); // Linha de separação
+
+    // Exibindo o Navio 2 (Horizontal)
+    printf("--- Posicionamento do Navio 2 (Horizontal - %d segmentos) ---\n", TAMANHO_N2);
+    for (int i = 0; i < TAMANHO_N2; i++) {
+        // Exibe a coordenada de cada segmento
+        printf("Segmento %d: Coordenada (X: %d, Y: %d)\n", i + 1, navio2_x[i], navio2_y[i]);
+    }
+
+    return 0;
+}
